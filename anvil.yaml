@@ -3,7 +3,7 @@ correct_dependency_ids: {}
 db_schema: {}
 dependencies: []
 metadata: {}
-name: Clone of BibliotekaB prijava (3)
+name: BibliotekaB1prijava
 package_name: custom_signup
 renamed: true
 runtime_options: {client_version: '3', server_spec: null, server_version: python3-sandbox, version: 2}
